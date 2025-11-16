@@ -1,0 +1,22 @@
+/**
+ * If using a CSS pre-processor, tell it to overwrite this file. If not, place
+ * your custom CSS modifications here.
+ */
+/* Primary color override */
+a,
+.btn-primary,
+.navbar-inverse,
+.panel-heading,
+.label-primary {
+    background-color: #3F51B5 !important;
+    border-color: #3F51B5 !important;
+}
+
+h1, h2, h3, h4, h5, h6, body {
+    font-family: Georgia, 'Times New Roman', serif !important;
+}
+
+/* Optional: links color */
+a {
+    color: #3F51B5 !important;
+}
